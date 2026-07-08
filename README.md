@@ -1,1 +1,2 @@
 # agentic-trading-log
+.
